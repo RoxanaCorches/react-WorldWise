@@ -1,0 +1,19 @@
+import PropTypes from "prop-types";
+import styles from "./Button.module.css";
+
+function Button({ children, onClick, type = "default" }) {
+  return (
+    <button onClick={onClick} className={`${styles.btn} ${styles[type]}`}>
+      {children}
+    </button>
+  );
+}
+
+// ✅ Validare PropTypes
+Button.propTypes = {
+  children: PropTypes.node.isRequired,
+  onClick: PropTypes.func,
+  type: PropTypes.string, // Poți valida și ca enum mai jos
+};
+
+export default Button;

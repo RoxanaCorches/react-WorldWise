@@ -1,0 +1,52 @@
+{
+  "cities": [
+    {
+      "cityName": "Berlin",
+      "country": "Germany",
+      "emoji": "🇩🇪",
+      "date": "2027-02-12T09:24:11.863Z",
+      "notes": "Amazing 😃",
+      "position": {
+        "lat": 52.53586782505711,
+        "lng": 13.376933665713324
+      },
+      "id": "98443197"
+    },
+    {
+      "id": "78de",
+      "cityName": "In Salah",
+      "country": "Algeria",
+      "emoji": "🇩🇿",
+      "date": "2025-08-11T12:28:42.376Z",
+      "notes": "",
+      "position": {
+        "lat": "27.927713375511203",
+        "lng": "2.92838383081413"
+      }
+    },
+    {
+      "id": "26d5",
+      "cityName": "Querencia",
+      "country": "Brazil",
+      "emoji": "🇧🇷",
+      "date": "2025-08-11T13:31:37.848Z",
+      "notes": "Yesss",
+      "position": {
+        "lat": "-12.628788842932682",
+        "lng": "-52.709626074216935"
+      }
+    },
+    {
+      "id": "e121",
+      "cityName": "Rumbek",
+      "country": "South Sudan",
+      "emoji": "🇸🇸",
+      "date": "2025-08-14T13:32:05.000Z",
+      "notes": "Hehehe",
+      "position": {
+        "lat": "7.185814295256983",
+        "lng": "30.019582221195996"
+      }
+    }
+  ]
+}
